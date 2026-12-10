@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T22:03:08+07:00",
-  "updatedAtLabel": "10 Dec 2026, 22:03 WIB",
+  "updatedAt": "2026-12-10T22:18:09+07:00",
+  "updatedAtLabel": "10 Dec 2026, 22:18 WIB",
   "sorceress": {
     "status": "active",
     "credits": 6,
@@ -17,8 +17,8 @@
       "models": null
     },
     "agentrouter": {
-      "status": "unknown",
-      "models": null
+      "status": "active",
+      "models": 0
     },
     "xingchi": {
       "status": "active",
