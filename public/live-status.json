@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T20:18:13+07:00",
-  "updatedAtLabel": "10 Dec 2026, 20:18 WIB",
+  "updatedAt": "2026-12-10T20:54:07+07:00",
+  "updatedAtLabel": "10 Dec 2026, 20:54 WIB",
   "sorceress": {
     "status": "active",
     "credits": 6,
@@ -26,7 +26,7 @@
     }
   },
   "pollinations": {
-    "status": "unknown"
+    "status": "active"
   },
   "tasks": [
     {
