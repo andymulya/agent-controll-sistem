@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T22:48:08+07:00",
-  "updatedAtLabel": "11 Dec 2026, 22:48 WIB",
+  "updatedAt": "2026-12-12T16:03:08+07:00",
+  "updatedAtLabel": "12 Dec 2026, 16:03 WIB",
   "sorceress": {
     "status": "active",
     "credits": 6,
@@ -10,7 +10,7 @@
   "gateways": {
     "apinex": {
       "status": "active",
-      "models": 51
+      "models": 52
     },
     "iamhc": {
       "status": "unknown",
