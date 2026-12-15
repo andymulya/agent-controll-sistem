@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T16:33:14+07:00",
-  "updatedAtLabel": "13 Dec 2026, 16:33 WIB",
+  "updatedAt": "2026-12-15T08:18:09+07:00",
+  "updatedAtLabel": "15 Dec 2026, 08:18 WIB",
   "sorceress": {
     "status": "active",
     "credits": 6,
@@ -10,7 +10,7 @@
   "gateways": {
     "apinex": {
       "status": "active",
-      "models": 53
+      "models": 52
     },
     "iamhc": {
       "status": "unknown",
@@ -21,8 +21,8 @@
       "models": 0
     },
     "xingchi": {
-      "status": "active",
-      "models": 26
+      "status": "unknown",
+      "models": null
     }
   },
   "pollinations": {
