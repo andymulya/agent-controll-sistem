@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T08:18:09+07:00",
-  "updatedAtLabel": "15 Dec 2026, 08:18 WIB",
+  "updatedAt": "2026-12-15T08:38:59+07:00",
+  "updatedAtLabel": "15 Dec 2026, 08:38 WIB",
   "sorceress": {
     "status": "active",
     "credits": 6,
@@ -21,8 +21,8 @@
       "models": 0
     },
     "xingchi": {
-      "status": "unknown",
-      "models": null
+      "status": "active",
+      "models": 1
     }
   },
   "pollinations": {
